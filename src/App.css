@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+h1{
+  color:pink;
+  border: hotpink 10px;
+  padding:5px;
+  background-color: palevioletred ;
+
+
+}
